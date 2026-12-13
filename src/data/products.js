@@ -98,25 +98,29 @@ export const categoriesProducts = [
         category: "Clothing",
         image: clothes,
         icon: 'fa-shirt',
-        path: '/clothing'
+        path: '/clothing',
+        description: "Stylish everyday and formal wear for every season."
     },
     {
         category: "Shoes",
         image: categoriesShoes,
         icon: 'fa-person-walking',
-        path: '/shoes'
+        path: '/shoes',
+        description: "Comfortable footwear for work, sport and casual outings."
     },
     {
         category: "electronics",
         image: electronics,
         icon: 'fa-headphones',
-        path: '/electronics'
+        path: '/electronics',
+        description: "Smart devices and gadgets for work and entertainment."
     },
     {
         category: "Home & Living",
         image: home,
         icon: 'fa-house',
-        path: '/home&living'
+        path: '/home&living',
+        description: "Decor, kitchenware and appliances to make your home cozy."
     },
 ];
 
@@ -128,6 +132,7 @@ export const clothing = [
     price: "89",
     rating: 4.8,
     image: oneClothing,
+    description: "A tailored beige blazer that adds polish to office and casual looks.",
   },
   {
     id: 10,
@@ -135,6 +140,7 @@ export const clothing = [
     price: "65",
     rating: 4.7,
     image: twoClothing,
+    description: "A soft cream sweater for warmth and effortless style.",
   },
   {
     id: 11,
@@ -142,6 +148,7 @@ export const clothing = [
     price: "49",
     rating: 4.6,
     image: threeClothing,
+    description: "A classic black shirt that pairs easily with any outfit.",
   },
   {
     id: 12,
@@ -149,6 +156,7 @@ export const clothing = [
     price: "42",
     rating: 4.5,
     image: fourClothing,
+    description: "A light striped top with a fresh, casual feel.",
   },
   {
     id: 13,
@@ -156,6 +164,7 @@ export const clothing = [
     price: "55",
     rating: 4.8,
     image: fiveClothing,
+    description: "A cozy gray hoodie made for relaxed everyday wear.",
   },
   {
     id: 14,
@@ -163,6 +172,7 @@ export const clothing = [
     price: "59",
     rating: 4.7,
     image: sixClothing,
+    description: "A comfortable brown sweatshirt in a warm, versatile shade.",
   },
   {
     id: 15,
@@ -170,6 +180,7 @@ export const clothing = [
     price: "95",
     rating: 4.9,
     image: sevenClothing,
+    description: "An elegant satin dress, ideal for evenings and special occasions.",
   },
   {
     id: 16,
@@ -177,6 +188,7 @@ export const clothing = [
     price: "110",
     rating: 4.8,
     image: eightClothing,
+    description: "A timeless trench coat that layers beautifully in cooler weather.",
   },
 ];
 
@@ -188,6 +200,7 @@ export const electronic = [
     price: 999,
     rating: 4.9,
     image: oneElectronics,
+    description: "A powerful smartphone for calls, photos and daily apps.",
   },
   {
     id: 28,
@@ -195,6 +208,7 @@ export const electronic = [
     price: 1499,
     rating: 4.8,
     image: twoElectronics,
+    description: "A capable laptop for work, study and entertainment.",
   },
   {
     id: 29,
@@ -202,6 +216,7 @@ export const electronic = [
     price: 249,
     rating: 4.7,
     image: threeElectronics,
+    description: "Comfortable headphones with rich, immersive sound.",
   },
   {
     id: 30,
@@ -209,6 +224,7 @@ export const electronic = [
     price: 349,
     rating: 4.6,
     image: fourElectronics,
+    description: "A smart watch to track activity and keep notifications on your wrist.",
   },
   {
     id: 31,
@@ -216,6 +232,7 @@ export const electronic = [
     price: 1299,
     rating: 4.8,
     image: fiveElectronics,
+    description: "A quality camera for capturing sharp, detailed moments.",
   },
   {
     id: 32,
@@ -223,6 +240,7 @@ export const electronic = [
     price: 179,
     rating: 4.7,
     image: sixElectronics,
+    description: "Compact earbuds for music and calls on the go.",
   },
   {
     id: 33,
@@ -230,6 +248,7 @@ export const electronic = [
     price: 699,
     rating: 4.8,
     image: sevenElectronics,
+    description: "A portable tablet for browsing, reading and streaming.",
   },
   {
     id: 34,
@@ -237,6 +256,7 @@ export const electronic = [
     price: 159,
     rating: 4.6,
     image: eightElectronics,
+    description: "A compact speaker that fills the room with clear sound.",
   },
 ];
 
@@ -246,38 +266,62 @@ export const featuredProducts1 = [
     title: "Knit Sneakers",
     price: 89.99,
     rating: 4.8,
-    image: oneFeaturedProducts1
+    image: oneFeaturedProducts1,
+    description: "Lightweight knit sneakers for all-day comfort."
   },
   {
     title: "Urban Shield Jacket",
     price: 129.99,
     rating: 4.7,
-    image: twoFeaturedProducts1
+    image: twoFeaturedProducts1,
+    description: "A practical jacket designed for city life and changing weather."
   },
   {
     title: "Halo Table Lamp",
     price: 59.99,
     rating: 4.9,
-    image: threeFeaturedProducts1
+    image: threeFeaturedProducts1,
+    description: "A modern table lamp that casts a soft, warm glow."
   },
   {
     title: "Vacuum Pro",
     price: 349.99,
     rating: 4.6,
-    image: fourFeaturedProducts1
+    image: fourFeaturedProducts1,
+    description: "A powerful vacuum for quick and thorough cleaning."
   },
   {
     title: "Luna Lounge Chair",
     price: 279.99,
     rating: 4.8,
-    image: fiveFeaturedProducts1
+    image: fiveFeaturedProducts1,
+    description: "A stylish lounge chair made for relaxing in comfort."
   },
   {
     title: "Hair Dryer",
     price: 99.99,
     rating: 4.7,
-    image: sixFeaturedProducts1
-  }
+    image: sixFeaturedProducts1,
+    description: "A handy hair dryer for fast, easy styling."
+  },
+  {
+    id: 7,
+    title: "Luna Lounge Chair",
+    category: "Furniture",
+    price: 279.99,
+    rating: 4.8,
+    image: sevenFeaturedProducts2,
+    description: "A stylish lounge chair made for relaxing in comfort."
+  },
+  {
+    id: 8,
+    title: "Hair Dryer",
+    category: "Beauty",
+    price: 99.99,
+    rating: 4.7,
+    image: eightFeaturedProducts2,
+    description: "A handy hair dryer for fast, easy styling."
+  },
 ];
 
 // featuredProducts2
@@ -288,7 +332,8 @@ export const featuredProducts2 = [
     category: "Shoes",
     price: 89.99,
     rating: 4.8,
-    image: oneFeaturedProducts2
+    image: oneFeaturedProducts2,
+    description: "Lightweight knit sneakers for all-day comfort."
   },
   {
     id: 2,
@@ -296,7 +341,8 @@ export const featuredProducts2 = [
     category: "Clothing",
     price: 129.99,
     rating: 4.7,
-    image: twoFeaturedProducts2
+    image: twoFeaturedProducts2,
+    description: "A practical jacket designed for city life and changing weather."
   },
   {
     id: 3,
@@ -304,7 +350,8 @@ export const featuredProducts2 = [
     category: "Home Decor",
     price: 59.99,
     rating: 4.9,
-    image: threeFeaturedProducts2
+    image: threeFeaturedProducts2,
+    description: "A modern table lamp that casts a soft, warm glow."
   },
   {
     id: 4,
@@ -312,7 +359,8 @@ export const featuredProducts2 = [
     category: "Home Appliances",
     price: 349.99,
     rating: 4.6,
-    image: fourFeaturedProducts2
+    image: fourFeaturedProducts2,
+    description: "A powerful vacuum for quick and thorough cleaning."
   },
   {
     id: 5,
@@ -320,7 +368,8 @@ export const featuredProducts2 = [
     category: "Furniture",
     price: 279.99,
     rating: 4.8,
-    image: fiveFeaturedProducts2
+    image: fiveFeaturedProducts2,
+    description: "A stylish lounge chair made for relaxing in comfort."
   },
   {
     id: 6,
@@ -328,7 +377,8 @@ export const featuredProducts2 = [
     category: "Beauty",
     price: 99.99,
     rating: 4.7,
-    image: sixFeaturedProducts2
+    image: sixFeaturedProducts2,
+    description: "An ionic hair dryer for quick drying with less frizz."
   },
   {
     id: 7,
@@ -336,7 +386,8 @@ export const featuredProducts2 = [
     category: "Furniture",
     price: 279.99,
     rating: 4.8,
-    image: sevenFeaturedProducts2
+    image: sevenFeaturedProducts2,
+    description: "A stylish lounge chair made for relaxing in comfort."
   },
   {
     id: 8,
@@ -344,7 +395,8 @@ export const featuredProducts2 = [
     category: "Beauty",
     price: 99.99,
     rating: 4.7,
-    image: eightFeaturedProducts2
+    image: eightFeaturedProducts2,
+    description: "A handy hair dryer for fast, easy styling."
   }
 ];
 
@@ -356,6 +408,7 @@ export const homeLiving = [
     price: 35,
     rating: 4.6,
     image: oneHomeLiving,
+    description: "A graceful vase to brighten any corner with flowers.",
   },
   {
     id: 36,
@@ -363,6 +416,7 @@ export const homeLiving = [
     price: 49,
     rating: 4.9,
     image: twoHomeLiving,
+    description: "A table lamp with warm light for bedside or desk.",
   },
   {
     id: 37,
@@ -370,6 +424,7 @@ export const homeLiving = [
     price: 129,
     rating: 4.8,
     image: threeHomeLiving,
+    description: "A complete cookware set for everyday cooking.",
   },
   {
     id: 38,
@@ -377,6 +432,7 @@ export const homeLiving = [
     price: 149,
     rating: 4.8,
     image: fourHomeLiving,
+    description: "An easy-to-use coffee machine for fresh coffee at home.",
   },
   {
     id: 39,
@@ -384,6 +440,7 @@ export const homeLiving = [
     price: 199,
     rating: 4.7,
     image: fiveHomeLiving,
+    description: "An efficient vacuum cleaner for floors and carpets.",
   },
   {
     id: 40,
@@ -391,6 +448,7 @@ export const homeLiving = [
     price: 89,
     rating: 4.7,
     image: sixHomeLiving,
+    description: "A soft bedding set for restful, comfortable sleep.",
   },
   {
     id: 41,
@@ -398,6 +456,7 @@ export const homeLiving = [
     price: 109,
     rating: 4.5,
     image: sevenHomeLiving,
+    description: "A versatile toaster oven for toasting, baking and reheating.",
   },
   {
     id: 42,
@@ -405,6 +464,7 @@ export const homeLiving = [
     price: 179,
     rating: 4.6,
     image: eightHomeLiving,
+    description: "An air purifier that helps keep indoor air fresh and clean.",
   },
 ];
 
@@ -416,6 +476,7 @@ export const shoes = [
     price: 89,
     rating: 4.8,
     image: oneShoes,
+    description: "Elegant classic heels for formal and evening looks.",
   },
   {
     id: 18,
@@ -423,6 +484,7 @@ export const shoes = [
     price: 75,
     rating: 4.7,
     image: twoShoes,
+    description: "Clean white sneakers that go with almost everything.",
   },
   {
     id: 19,
@@ -430,6 +492,7 @@ export const shoes = [
     price: 99,
     rating: 4.9,
     image: threeShoes,
+    description: "Refined formal shoes for the office and special events.",
   },
   {
     id: 20,
@@ -437,6 +500,7 @@ export const shoes = [
     price: 84,
     rating: 4.6,
     image: fourShoes,
+    description: "Stable block heels that combine height with comfort.",
   },
   {
     id: 21,
@@ -444,6 +508,7 @@ export const shoes = [
     price: 79,
     rating: 4.8,
     image: fiveShoes,
+    description: "Supportive sport sneakers for an active lifestyle.",
   },
   {
     id: 22,
@@ -451,6 +516,7 @@ export const shoes = [
     price: 92,
     rating: 4.7,
     image: sixShoes,
+    description: "Casual leather shoes built for everyday wear.",
   },
   {
     id: 23,
@@ -458,6 +524,7 @@ export const shoes = [
     price: 59,
     rating: 4.5,
     image: sevenShoes,
+    description: "Simple, comfortable ballet flats for daily use.",
   },
   {
     id: 24,
@@ -465,6 +532,7 @@ export const shoes = [
     price: 88,
     rating: 4.8,
     image: eightShoes,
+    description: "Smart suede loafers with an easy slip-on fit.",
   },
   {
     id: 25,
@@ -472,6 +540,7 @@ export const shoes = [
     price: 55,
     rating: 4.5,
     image: nineShoes,
+    description: "Simple, comfortable ballet flats for daily use.",
   },
   {
     id: 26,
@@ -479,34 +548,35 @@ export const shoes = [
     price: 80,
     rating: 4.8,
     image: tenShoes,
+    description: "Smart suede loafers with an easy slip-on fit.",
   },
 ];
 
 // topSellers
 export const topSellers = [
   {
-    image: oneTopSellers,
+    image: oneTopSellers
   },
   {
-    image: twoTopSellers,
+    image: twoTopSellers
   },
   {
-    image: threeTopSellers,
+    image: threeTopSellers
   },
   {
-    image: fourTopSellers,
+    image: fourTopSellers
   },
   {
-    image: fiveTopSellers,
+    image: fiveTopSellers
   },
   {
-    image: sixTopSellers,
+    image: sixTopSellers
   },
   {
-    image: sevenTopSellers,
+    image: sevenTopSellers
   },
   {
-    image: eightTopSellers,
+    image: eightTopSellers
   },
 ];
 
@@ -518,6 +588,7 @@ export const topSellers2 = [
     price: 59,
     rating: 4.8,
     image: oneTopSellers2,
+    description: "A cozy sky blue hoodie with a fresh, relaxed look.",
   },
   {
     id: 44,
@@ -525,6 +596,7 @@ export const topSellers2 = [
     price: 89,
     rating: 4.9,
     image: twoTopSellers2,
+    description: "Sleek white leather sneakers for a clean, modern style.",
   },
   {
     id: 45,
@@ -532,6 +604,7 @@ export const topSellers2 = [
     price: 999,
     rating: 4.9,
     image: threeTopSellers2,
+    description: "A premium smartphone for smooth performance and great photos.",
   },
   {
     id: 46,
@@ -539,6 +612,7 @@ export const topSellers2 = [
     price: 149,
     rating: 4.8,
     image: fourTopSellers2,
+    description: "Wireless headphones for clear sound without cables.",
   },
   {
     id: 47,
@@ -546,6 +620,7 @@ export const topSellers2 = [
     price: 79,
     rating: 4.7,
     image: fiveTopSellers2,
+    description: "A chic pink leather handbag with room for daily essentials.",
   },
   {
     id: 48,
@@ -553,6 +628,7 @@ export const topSellers2 = [
     price: 649,
     rating: 4.8,
     image: sixTopSellers2,
+    description: "A modern fabric sofa that brings comfort to your living room.",
   },
   {
     id: 49,
@@ -560,6 +636,7 @@ export const topSellers2 = [
     price: 179,
     rating: 4.7,
     image: sevenTopSellers2,
+    description: "An elegant rose gold watch that completes any outfit.",
   },
   {
     id: 50,
@@ -567,6 +644,7 @@ export const topSellers2 = [
     price: 69,
     rating: 4.8,
     image: eightTopSellers2,
+    description: "A mint-colored cooking pot that adds charm to your kitchen.",
   },
   {
     id: 51,
@@ -574,6 +652,7 @@ export const topSellers2 = [
     price: 49,
     rating: 4.7,
     image: nineTopSellers2,
+    description: "A relaxed olive shirt for easy everyday styling.",
   },
   {
     id: 52,
@@ -581,6 +660,7 @@ export const topSellers2 = [
     price: 94,
     rating: 4.8,
     image: tenTopSellers2,
+    description: "Lightweight running shoes for training and daily jogs.",
   },
   {
     id: 53,
@@ -588,6 +668,7 @@ export const topSellers2 = [
     price: 699,
     rating: 4.9,
     image: elevenTopSellers2,
+    description: "A high-performance tablet for work and creativity.",
   },
   {
     id: 54,
@@ -595,6 +676,7 @@ export const topSellers2 = [
     price: 169,
     rating: 4.6,
     image: twelveTopSellers2,
+    description: "A classic gold watch with a timeless look.",
   },
   {
     id: 55,
@@ -602,6 +684,7 @@ export const topSellers2 = [
     price: 74,
     rating: 4.7,
     image: thirteenTopSellers2,
+    description: "A spacious peach tote for shopping, work or travel.",
   },
   {
     id: 56,
@@ -609,6 +692,7 @@ export const topSellers2 = [
     price: 389,
     rating: 4.8,
     image: fourteenTopSellers2,
+    description: "A comfortable lounge chair for reading and unwinding.",
   },
   {
     id: 57,
@@ -616,5 +700,6 @@ export const topSellers2 = [
     price: 99,
     rating: 4.9,
     image: fifteenTopSellers2,
+    description: "A lavender Dutch oven for slow cooking, stews and baking.",
   },
 ];
