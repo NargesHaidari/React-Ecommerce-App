@@ -1,29 +1,48 @@
-
-
 import { Link } from 'react-router-dom'
 import {shoes} from '../data/products.js'
-import { useContext } from 'react'
-import { CartContext } from './context/CartContext.jsx'
+import { useContext } from "react";
+import { CartContext } from './context/CartContext.jsx';
 
+const styles = {
+    page: "min-h-screen bg-gray-50 p-4 sm:p-6 lg:p-10",
+    container: "max-w-6xl mx-auto",
+    header: "flex items-center justify-between mb-8",
+    heading: "text-2xl sm:text-3xl font-bold text-gray-800",
+    backLink: "flex items-center gap-2 border border-gray-300 bg-white px-4 py-2 rounded-xl text-sm font-medium hover:bg-gray-100 transition",
+    productGrid: "grid grid-cols-[repeat(auto-fill,minmax(min(100%,14rem),1fr))] gap-4 sm:gap-6",
+    card: "bg-white border border-gray-100 rounded-2xl p-4 shadow-sm flex flex-col items-center gap-2 text-center transition hover:shadow-md",
+    imageWrapper: "w-full aspect-[4/5] bg-gray-50 rounded-xl overflow-hidden",
+    image: "w-full h-full object-cover object-center transition duration-300 hover:scale-105",
+    title: "text-base sm:text-lg font-semibold text-gray-800",
+    rating: "text-sm text-gray-500",
+    starIcon: "text-yellow-400 fa-solid fa-star mr-1",
+    price: "text-lg font-bold text-blue-600",
+    addButton: "w-full bg-blue-600 text-white py-2 rounded-xl font-semibold mt-auto hover:bg-blue-700 transition active:scale-95",
+}
 
 export default function Shoes(){
-    const { addToCart } = useContext(CartContext)
+    const { addToCart } = useContext(CartContext);
+
     return(
-        <div className='py-6 px-6 flex flex-col gap-4 items-center'>
-            <h3 className='text-camel font-semibold text-4xl'>Shoes</h3>
-            <Link to="/" className="ml-auto border-[2px] py-2 px-4 rounded-lg transition-all duration-300 hover:scale-105 active:scale-100">Back <i className="fa-solid fa-arrow-right"></i></Link>
-            <div className='flex gap-2 flex-wrap justify-center'>
-                {
-                shoes.map((item)=>(
-                    <div key={item.id} className='flex flex-col gap-2 min-w-56 items-center p-2 bg-warmCream rounded-lg'>
-                        <div className="overflow-hidden rounded-lg w-full"><img className='transition-all duration-200 h-[240px] object-cover object-center w-full rounded-lg hover:scale-105' src={item.image} alt="product-image" /></div>
-                        <h3>{item.title}</h3>
-                        <p><i className="text-yellow-400 fa-solid fa-star"></i>{item.rating}</p>
-                        <p>{item.price}$</p>
-                        <button onClick={()=>{addToCart(item)}} className="border-[2px] py-1 px-3 rounded-lg transition-all duration-300 hover:scale-105 active:scale-100">Add to cart</button>
-                    </div>
-                ))
-                }
+        <div className={styles.page}>
+            <div className={styles.container}>
+                <div className={styles.header}>
+                    <h3 className={styles.heading}>Shoes</h3>
+                    <Link to="/" className={styles.backLink}>Back <i className="fa-solid fa-arrow-right"></i></Link>
+                </div>
+                <div className={styles.productGrid}>
+                    {shoes.map((item)=>(
+                        <div key={item.id} className={styles.card}>
+                            <div className={styles.imageWrapper}>
+                                <img className={styles.image} src={item.image} alt={item.title} />
+                            </div>
+                            <h3 className={styles.title}>{item.title}</h3>
+                            <p className={styles.rating}><i className={styles.starIcon}></i>{item.rating}</p>
+                            <p className={styles.price}>{item.price}$</p>
+                            <button onClick={()=>{addToCart(item)}} className={styles.addButton}>Add to cart</button>
+                        </div>
+                    ))}
+                </div>
             </div>
         </div>
     )

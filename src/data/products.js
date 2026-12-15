@@ -555,28 +555,68 @@ export const shoes = [
 // topSellers
 export const topSellers = [
   {
-    image: oneTopSellers
+    id: 58,
+    title: "Classic Denim Jacket",
+    price: 79,
+    rating: 4.8,
+    image: oneTopSellers,
+    description: "A classic denim jacket that pairs with almost anything.",
   },
   {
-    image: twoTopSellers
+    id: 59,
+    title: "Everyday Sneakers",
+    price: 85,
+    rating: 4.7,
+    image: twoTopSellers,
+    description: "Comfortable sneakers made for daily wear.",
   },
   {
-    image: threeTopSellers
+    id: 60,
+    title: "Smart Watch",
+    price: 199,
+    rating: 4.9,
+    image: threeTopSellers,
+    description: "A smart watch that keeps track of your day.",
   },
   {
-    image: fourTopSellers
+    id: 61,
+    title: "Leather Backpack",
+    price: 95,
+    rating: 4.6,
+    image: fourTopSellers,
+    description: "A durable backpack with plenty of room.",
   },
   {
-    image: fiveTopSellers
+    id: 62,
+    title: "Bluetooth Speaker",
+    price: 59,
+    rating: 4.7,
+    image: fiveTopSellers,
+    description: "A compact speaker with rich sound.",
   },
   {
-    image: sixTopSellers
+    id: 63,
+    title: "Ceramic Table Lamp",
+    price: 45,
+    rating: 4.5,
+    image: sixTopSellers,
+    description: "A warm table lamp for any room.",
   },
   {
-    image: sevenTopSellers
+    id: 64,
+    title: "Cotton Sweatshirt",
+    price: 54,
+    rating: 4.8,
+    image: sevenTopSellers,
+    description: "A soft cotton sweatshirt for cool days.",
   },
   {
-    image: eightTopSellers
+    id: 65,
+    title: "Polarized Sunglasses",
+    price: 39,
+    rating: 4.6,
+    image: eightTopSellers,
+    description: "Lightweight sunglasses with polarized lenses.",
   },
 ];
 

@@ -1,24 +1,49 @@
+import { Link } from "react-router-dom"
+import { topSellers } from "../data/products.js"
+import { useContext } from "react"
+import { CartContext } from "./context/CartContext.jsx"
 
+const styles = {
+    page: "bg-gray-50 p-4 sm:p-6 lg:p-10",
+    container: "max-w-6xl mx-auto",
+    header: "flex items-center justify-between mb-8",
+    heading: "text-2xl sm:text-3xl font-bold text-gray-800",
+    viewLink: "flex items-center gap-2 border border-gray-300 bg-white px-4 py-2 rounded-xl text-sm font-medium hover:bg-gray-100 transition",
+    productGrid: "grid grid-cols-[repeat(auto-fill,minmax(min(100%,14rem),1fr))] gap-4 sm:gap-6",
+    card: "bg-white border border-gray-100 rounded-2xl p-4 shadow-sm flex flex-col items-center gap-2 text-center transition hover:shadow-md",
+    imageWrapper: "w-full aspect-[4/5] bg-gray-50 rounded-xl overflow-hidden",
+    image: "w-full h-full object-cover object-center transition duration-300 hover:scale-105",
+    title: "text-base sm:text-lg font-semibold text-gray-800",
+    rating: "text-sm text-gray-500",
+    starIcon: "text-yellow-400 fa-solid fa-star mr-1",
+    price: "text-lg font-bold text-blue-600",
+    addButton: "w-full bg-blue-600 text-white py-2 rounded-xl font-semibold mt-auto hover:bg-blue-700 transition active:scale-95",
+}
 
-import { topSellers } from "../data/products.js";
-import { Link } from "react-router-dom";
+export default function TopSellers1(){
+    const { addToCart } = useContext(CartContext)
 
-export default function TopSellers(){
-    return (
-        <div id="deals" className="scroll-mt-20 my-20 mx-4 items-start rounded-lg flex flex-col gap-4 bg-warmCream p-4">
-            <h3 className="font-bold text-4xl text-camel">Top Sellers</h3>
-            
-            <div className="w-full justify-center flex flex-wrap gap-2">
-            {
-                topSellers.map((item)=>(
-                    <div className="h-[200px] w-[170px] overflow-hidden rounded-lg  ">
-                        <img key={item.key} className="hover:scale-110 duration-200 transition-all h-full w-full object-center object-cover" src={item.image} alt="product-image" />
-                    </div>
-                ))
-            }            
+    return(
+        <section className={styles.page}>
+            <div className={styles.container}>
+                <div className={styles.header}>
+                    <h3 className={styles.heading}>Top Sellers</h3>
+                    <Link to="/topSellers2" className={styles.viewLink}>View All <i className="fa-solid fa-arrow-right"></i></Link>
+                </div>
+                <div className={styles.productGrid}>
+                    {topSellers.map((item)=>(
+                        <div key={item.id} className={styles.card}>
+                            <div className={styles.imageWrapper}>
+                                <img className={styles.image} src={item.image} alt={item.title} />
+                            </div>
+                            <h3 className={styles.title}>{item.title}</h3>
+                            <p className={styles.rating}><i className={styles.starIcon}></i>{item.rating}</p>
+                            <p className={styles.price}>{item.price}$</p>
+                            <button onClick={()=>{addToCart(item)}} className={styles.addButton}>Add to cart</button>
+                        </div>
+                    ))}
+                </div>
             </div>
-
-            <Link to="/topSellers2" className="mr-auto ml-auto border-[2px] py-2 px-4 rounded-lg transition-all duration-300 hover:scale-105 active:scale-100">View All <i class="fa-solid fa-arrow-right"></i></Link>
-        </div>
+        </section>
     )
 }
