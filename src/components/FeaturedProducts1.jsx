@@ -28,8 +28,8 @@ export default function FeaturedProducts1(){
                     <Link to="/featuredProducts2" className={styles.viewAll}>View All <i className={styles.arrow}></i></Link>
                 </div>
                 <div className={styles.productGrid}>
-                    {featuredProducts1.map((item)=>(
-                        <ProductCard key={item.key} item={item}/>
+                    {featuredProducts1.map((item, index)=>(
+                        <ProductCard key={index} item={item}/>
                     ))}
                 </div>
             </div>

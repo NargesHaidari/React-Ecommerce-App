@@ -3,7 +3,6 @@ import { createContext, useState , useEffect } from "react";
 export const CartContext = createContext()
 
 
-
 export function CartProvider({ children }){
         let [products , setProducts] = useState(()=>{
 

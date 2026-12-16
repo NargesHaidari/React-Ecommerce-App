@@ -260,146 +260,6 @@ export const electronic = [
   },
 ];
 
-// featuredProducts1
-export const featuredProducts1 = [
-  {
-    title: "Knit Sneakers",
-    price: 89.99,
-    rating: 4.8,
-    image: oneFeaturedProducts1,
-    description: "Lightweight knit sneakers for all-day comfort."
-  },
-  {
-    title: "Urban Shield Jacket",
-    price: 129.99,
-    rating: 4.7,
-    image: twoFeaturedProducts1,
-    description: "A practical jacket designed for city life and changing weather."
-  },
-  {
-    title: "Halo Table Lamp",
-    price: 59.99,
-    rating: 4.9,
-    image: threeFeaturedProducts1,
-    description: "A modern table lamp that casts a soft, warm glow."
-  },
-  {
-    title: "Vacuum Pro",
-    price: 349.99,
-    rating: 4.6,
-    image: fourFeaturedProducts1,
-    description: "A powerful vacuum for quick and thorough cleaning."
-  },
-  {
-    title: "Luna Lounge Chair",
-    price: 279.99,
-    rating: 4.8,
-    image: fiveFeaturedProducts1,
-    description: "A stylish lounge chair made for relaxing in comfort."
-  },
-  {
-    title: "Hair Dryer",
-    price: 99.99,
-    rating: 4.7,
-    image: sixFeaturedProducts1,
-    description: "A handy hair dryer for fast, easy styling."
-  },
-  {
-    id: 7,
-    title: "Luna Lounge Chair",
-    category: "Furniture",
-    price: 279.99,
-    rating: 4.8,
-    image: sevenFeaturedProducts2,
-    description: "A stylish lounge chair made for relaxing in comfort."
-  },
-  {
-    id: 8,
-    title: "Hair Dryer",
-    category: "Beauty",
-    price: 99.99,
-    rating: 4.7,
-    image: eightFeaturedProducts2,
-    description: "A handy hair dryer for fast, easy styling."
-  },
-];
-
-// featuredProducts2
-export const featuredProducts2 = [
-  {
-    id: 1,
-    title: "Knit Sneakers",
-    category: "Shoes",
-    price: 89.99,
-    rating: 4.8,
-    image: oneFeaturedProducts2,
-    description: "Lightweight knit sneakers for all-day comfort."
-  },
-  {
-    id: 2,
-    title: "Urban Shield Jacket",
-    category: "Clothing",
-    price: 129.99,
-    rating: 4.7,
-    image: twoFeaturedProducts2,
-    description: "A practical jacket designed for city life and changing weather."
-  },
-  {
-    id: 3,
-    title: "Halo Table Lamp",
-    category: "Home Decor",
-    price: 59.99,
-    rating: 4.9,
-    image: threeFeaturedProducts2,
-    description: "A modern table lamp that casts a soft, warm glow."
-  },
-  {
-    id: 4,
-    title: "Vacuum Pro",
-    category: "Home Appliances",
-    price: 349.99,
-    rating: 4.6,
-    image: fourFeaturedProducts2,
-    description: "A powerful vacuum for quick and thorough cleaning."
-  },
-  {
-    id: 5,
-    title: "Luna Lounge Chair",
-    category: "Furniture",
-    price: 279.99,
-    rating: 4.8,
-    image: fiveFeaturedProducts2,
-    description: "A stylish lounge chair made for relaxing in comfort."
-  },
-  {
-    id: 6,
-    title: "AirFlow Ionic Hair Dryer",
-    category: "Beauty",
-    price: 99.99,
-    rating: 4.7,
-    image: sixFeaturedProducts2,
-    description: "An ionic hair dryer for quick drying with less frizz."
-  },
-  {
-    id: 7,
-    title: "Luna Lounge Chair",
-    category: "Furniture",
-    price: 279.99,
-    rating: 4.8,
-    image: sevenFeaturedProducts2,
-    description: "A stylish lounge chair made for relaxing in comfort."
-  },
-  {
-    id: 8,
-    title: "Hair Dryer",
-    category: "Beauty",
-    price: 99.99,
-    rating: 4.7,
-    image: eightFeaturedProducts2,
-    description: "A handy hair dryer for fast, easy styling."
-  }
-];
-
 // home&living
 export const homeLiving = [
   {
@@ -550,6 +410,146 @@ export const shoes = [
     image: tenShoes,
     description: "Smart suede loafers with an easy slip-on fit.",
   },
+];
+
+// featuredProducts1
+export const featuredProducts1 = [
+  {
+    title: "Knit Sneakers",
+    price: 89.99,
+    rating: 4.8,
+    image: oneFeaturedProducts1,
+    description: "Lightweight knit sneakers for all-day comfort."
+  },
+  {
+    title: "Urban Shield Jacket",
+    price: 129.99,
+    rating: 4.7,
+    image: twoFeaturedProducts1,
+    description: "A practical jacket designed for city life and changing weather."
+  },
+  {
+    title: "Halo Table Lamp",
+    price: 59.99,
+    rating: 4.9,
+    image: threeFeaturedProducts1,
+    description: "A modern table lamp that casts a soft, warm glow."
+  },
+  {
+    title: "Vacuum Pro",
+    price: 349.99,
+    rating: 4.6,
+    image: fourFeaturedProducts1,
+    description: "A powerful vacuum for quick and thorough cleaning."
+  },
+  {
+    title: "Luna Lounge Chair",
+    price: 279.99,
+    rating: 4.8,
+    image: fiveFeaturedProducts1,
+    description: "A stylish lounge chair made for relaxing in comfort."
+  },
+  {
+    title: "Hair Dryer",
+    price: 99.99,
+    rating: 4.7,
+    image: sixFeaturedProducts1,
+    description: "A handy hair dryer for fast, easy styling."
+  },
+  {
+    id: 7,
+    title: "Luna Lounge Chair",
+    category: "Furniture",
+    price: 279.99,
+    rating: 4.8,
+    image: sevenFeaturedProducts2,
+    description: "A stylish lounge chair made for relaxing in comfort."
+  },
+  {
+    id: 8,
+    title: "Hair Dryer",
+    category: "Beauty",
+    price: 99.99,
+    rating: 4.7,
+    image: eightFeaturedProducts2,
+    description: "A handy hair dryer for fast, easy styling."
+  },
+];
+
+// featuredProducts2
+export const featuredProducts2 = [
+  {
+    id: 1,
+    title: "Knit Sneakers",
+    category: "Shoes",
+    price: 89.99,
+    rating: 4.8,
+    image: oneFeaturedProducts2,
+    description: "Lightweight knit sneakers for all-day comfort."
+  },
+  {
+    id: 2,
+    title: "Urban Shield Jacket",
+    category: "Clothing",
+    price: 129.99,
+    rating: 4.7,
+    image: twoFeaturedProducts2,
+    description: "A practical jacket designed for city life and changing weather."
+  },
+  {
+    id: 3,
+    title: "Halo Table Lamp",
+    category: "Home Decor",
+    price: 59.99,
+    rating: 4.9,
+    image: threeFeaturedProducts2,
+    description: "A modern table lamp that casts a soft, warm glow."
+  },
+  {
+    id: 4,
+    title: "Vacuum Pro",
+    category: "Home Appliances",
+    price: 349.99,
+    rating: 4.6,
+    image: fourFeaturedProducts2,
+    description: "A powerful vacuum for quick and thorough cleaning."
+  },
+  {
+    id: 5,
+    title: "Luna Lounge Chair",
+    category: "Furniture",
+    price: 279.99,
+    rating: 4.8,
+    image: fiveFeaturedProducts2,
+    description: "A stylish lounge chair made for relaxing in comfort."
+  },
+  {
+    id: 6,
+    title: "AirFlow Ionic Hair Dryer",
+    category: "Beauty",
+    price: 99.99,
+    rating: 4.7,
+    image: sixFeaturedProducts2,
+    description: "An ionic hair dryer for quick drying with less frizz."
+  },
+  {
+    id: 7,
+    title: "Luna Lounge Chair",
+    category: "Furniture",
+    price: 279.99,
+    rating: 4.8,
+    image: sevenFeaturedProducts2,
+    description: "A stylish lounge chair made for relaxing in comfort."
+  },
+  {
+    id: 8,
+    title: "Hair Dryer",
+    category: "Beauty",
+    price: 99.99,
+    rating: 4.7,
+    image: eightFeaturedProducts2,
+    description: "A handy hair dryer for fast, easy styling."
+  }
 ];
 
 // topSellers

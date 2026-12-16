@@ -7,7 +7,6 @@ const styles = {
     container: "max-w-6xl mx-auto",
     header: "flex items-center justify-between mb-8",
     heading: "text-2xl sm:text-3xl font-bold text-gray-800",
-    backLink: "flex items-center gap-2 border border-gray-300 bg-white px-4 py-2 rounded-xl text-sm font-medium hover:bg-gray-100 transition",
     content: "grid grid-cols-1 lg:grid-cols-3 gap-6 items-start",
     productList: "lg:col-span-2 flex flex-col gap-4",
     card: "bg-white border border-gray-100 rounded-2xl p-4 sm:p-5 shadow-sm flex flex-col sm:flex-row items-center gap-4 sm:gap-6 transition hover:shadow-md",
@@ -73,11 +72,6 @@ export default function Cart() {
                     <h2 className={styles.heading}>
                         Shopping Cart
                     </h2>
-
-                    <Link to="/" className={styles.backLink}>
-                        <i className="fa-solid fa-arrow-left"></i>
-                        Back
-                    </Link>
                 </div>
 
                 {products.length === 0 ? (

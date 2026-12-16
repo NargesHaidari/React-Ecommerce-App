@@ -1,8 +1,8 @@
-import { useState } from 'react'
-import logo from '../assets/logo.png'
-import MenuIcon from './MenuIcon'
-import SearchIcon from './SearchIcon'
-import { Link } from 'react-router-dom'
+import { useState } from "react"
+import { Link } from "react-router-dom"
+import logo from "../assets/logo.png"
+import MenuIcon from "./MenuIcon"
+import SearchIcon from "./SearchIcon"
 
 const styles = {
     nav: "bg-white z-50 h-20 shadow-md flex justify-around fixed left-0 right-0 top-0",
@@ -15,28 +15,30 @@ const styles = {
     hideOnSearch: "max-[550px]:!hidden",
 }
 
-export default function Navigation(){
+export default function Navigation() {
     const [open, setOpen] = useState(false)
 
-    function handleSearchInput(){
+    function handleSearchInput() {
         setOpen(!open)
     }
 
-    return(
+    return (
         <nav className={styles.nav}>
-            <div className={`${styles.logoWrapper} ${open ? styles.hideOnSearch : ''}`}>
+            <Link to="/#header" className={`${styles.logoWrapper} ${open ? styles.hideOnSearch : ""}`}>
                 <img src={logo} alt="Logo" className={styles.logo} />
-            </div>
+            </Link>
             <ul className={styles.menu}>
-                <li><a href="#header" className={styles.navLink}>Home</a></li>
-                <li><a href="#categories" className={styles.navLink}>Categories</a></li>
-                <li><a href="#deals" className={styles.navLink}>Deals</a></li>
+                <li><Link to="/#header" className={styles.navLink}>Home</Link></li>
+                <li><Link to="/#categories" className={styles.navLink}>Categories</Link></li>
+                <li><Link to="/deals" className={styles.navLink}>Deals</Link></li>
                 <li><Link to="/cart" className={styles.navLink}>Cart</Link></li>
-                <li><a href="#footer" className={styles.navLink}>Footer</a></li>
+                <li><Link to="/#footer" className={styles.navLink}>Footer</Link></li>
             </ul>
             <div className={styles.actions}>
                 <SearchIcon onClick={handleSearchInput} open={open} />
-                <Link to="/cart"><i className={`${styles.cartIcon} ${open ? styles.hideOnSearch : ''}`}></i></Link>
+                <Link to="/cart">
+                    <i className={`${styles.cartIcon} ${open ? styles.hideOnSearch : ""}`}></i>
+                </Link>
                 <MenuIcon searchOpen={open} />
             </div>
         </nav>

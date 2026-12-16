@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom'
 import {homeLiving} from '../data/products.js'
 import { useContext } from 'react'
 import { CartContext } from './context/CartContext.jsx'
@@ -8,7 +7,6 @@ const styles = {
     container: "max-w-6xl mx-auto",
     header: "flex items-center justify-between mb-8",
     heading: "text-2xl sm:text-3xl font-bold text-gray-800",
-    backLink: "flex items-center gap-2 border border-gray-300 bg-white px-4 py-2 rounded-xl text-sm font-medium hover:bg-gray-100 transition",
     productGrid: "grid grid-cols-[repeat(auto-fill,minmax(min(100%,14rem),1fr))] gap-4 sm:gap-6",
     card: "bg-white border border-gray-100 rounded-2xl p-4 shadow-sm flex flex-col items-center gap-2 text-center transition hover:shadow-md",
     imageWrapper: "w-full aspect-[4/5] bg-gray-50 rounded-xl overflow-hidden",
@@ -28,7 +26,6 @@ export default function HomeLiving(){
             <div className={styles.container}>
                 <div className={styles.header}>
                     <h3 className={styles.heading}>Home & Living</h3>
-                    <Link to="/" className={styles.backLink}>Back <i className="fa-solid fa-arrow-right"></i></Link>
                 </div>
                 <div className={styles.productGrid}>
                     {homeLiving.map((item)=>(
