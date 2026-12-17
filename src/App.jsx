@@ -24,6 +24,8 @@ export default function App() {
                     <Route path="/topSellers2" element={<TopSellers2 />} />
                     <Route path="/cart" element={<Cart />} />
                     <Route path="/deals" element={<Deals />} />
+                    <Route path="/login" element={<div className="p-10">Login page</div>} />
+                    <Route path="/signup" element={<div className="p-10">Sign up page</div>} />         
                 </Route>
             </Routes>
         </Router>
